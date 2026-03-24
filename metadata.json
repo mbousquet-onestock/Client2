@@ -1,0 +1,5 @@
+{
+  "name": "Client Management System",
+  "description": "A comprehensive client management system with search, details, purchase history, and family tracking.",
+  "requestFramePermissions": []
+}
